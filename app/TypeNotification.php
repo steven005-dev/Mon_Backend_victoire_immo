@@ -1,0 +1,17 @@
+<?php
+
+namespace App;
+
+enum TypeNotification : string
+{
+    case PUBLICATION_NOUVELLE = 'PUBLICATION_NOUVELLE';
+    case RENDEZVOUS_DEMANDE = 'RENDEZVOUS_DEMANDE';
+    case RENDEZVOUS_REPONSE = 'RENDEZVOUS_REPONSE';
+    case INTERET_BIEN = 'INTERET_BIEN';
+    case CONTACT_MESSAGE = 'CONTACT_MESSAGE';
+    case REPONSE_MESSAGE = 'REPONSE_MESSAGE';
+    case AUTRE = 'AUTRE';
+}
+
+    
+
