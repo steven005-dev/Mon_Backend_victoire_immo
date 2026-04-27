@@ -138,6 +138,11 @@ public function filtrerBiens(Request $request)
 {
     $query = Biens::with('images');
 
+    // 🔎 Filtre par statut de transaction
+    if ($request->has('statut')) {
+        $query->where('statut', $request->statut);
+    }
+
     // 🔎 Filtre par type
     if ($request->has('type')) {
         $query->where('type', $request->type);

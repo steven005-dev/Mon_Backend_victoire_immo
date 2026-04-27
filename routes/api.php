@@ -14,8 +14,8 @@ Route::post('/logout', [AuthController::class, 'logout'])->middleware('auth:api'
 
 // 📋 Biens (publiques - lecture)
 Route::get('/biens', [BienController::class, 'AfficherBien']);
-Route::get('/biens/{id}', [BienController::class, 'afficherDetailed']);
 Route::get('/biens/filtre/search', [BienController::class, 'filtrerBiens']);
+Route::get('/biens/{id}', [BienController::class, 'afficherDetailed']);
 Route::get('/biens/{bienId}/images', [ImageBienController::class, 'afficherImagesBien']);
 
 // 🛡️ Routes admin (protégées)
